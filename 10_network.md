@@ -355,7 +355,7 @@ ss -tulpn
 
 Lihat chapter firewall:
 
-- `13_firewalls.md`
+- `12_firewalls.md`
 
 #### 6. Cek Akses dari Host Lain
 
@@ -401,9 +401,9 @@ Kadang problem utama justru:
 
 - Jangan sembarang membuka port hanya karena service gagal diakses.
 - Verifikasi dulu apakah service memang perlu dibuka ke jaringan lain.
-- Untuk akses remote yang aman, lihat `12_ssh.md`.
-- Untuk filtering traffic, lihat `13_firewalls.md`.
-- Untuk pembatasan policy service di sistem berbasis SELinux, lihat `14_SELinux.md`.
+- Untuk akses remote yang aman, lihat `11_ssh.md`.
+- Untuk filtering traffic, lihat `12_firewalls.md`.
+- Untuk pembatasan policy service di sistem berbasis SELinux, lihat `13_selinux.md`.
 
 ## Ringkasan Command
 

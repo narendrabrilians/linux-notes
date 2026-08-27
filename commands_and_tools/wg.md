@@ -22,5 +22,4 @@ sudo wg set wg0 peer <public-key> allowed-ips 10.0.0.2/32
 
 **Catatan sysadmin/security**
 
-Private key harus disimpan ketat. `AllowedIPs` mempengaruhi routing dan peer identity; salah konfigurasi bisa membuat traffic masuk/keluar tunnel tidak sesuai niat.
-
+Private key harus disimpan ketat. `AllowedIPs` mempengaruhi routing dan peer identity; salah konfigurasi bisa membuat traffic masuk/keluar tunnel tidak sesuai niat. `wg setconf` memakai format konfigurasi low-level `wg`; untuk file `wg-quick` yang berisi `Address`, `DNS`, atau `PostUp`, gunakan `wg-quick`.

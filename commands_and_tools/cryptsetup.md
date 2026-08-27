@@ -17,10 +17,9 @@ sudo cryptsetup luksFormat /dev/sdb1
 sudo cryptsetup open /dev/sdb1 secure_data
 sudo cryptsetup status secure_data
 sudo cryptsetup close secure_data
-sudo cryptsetup luksHeaderBackup /dev/sdb1 --header-backup-file luks-header.img
+sudo cryptsetup luksHeaderBackup --header-backup-file luks-header.img /dev/sdb1
 ```
 
 **Catatan sysadmin/security**
 
 Jaga passphrase, key file, dan header backup. Jika LUKS header rusak tanpa backup header, data bisa tidak bisa dipulihkan walaupun passphrase benar.
-

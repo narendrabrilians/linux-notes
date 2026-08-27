@@ -97,7 +97,9 @@ Linux mengenal beberapa file type utama. Ini biasanya terlihat pada karakter per
 | Character device | `c` | Device yang beroperasi byte per byte |
 | Block device | `b` | Device yang beroperasi per blok |
 | Named pipe | `p` | Kanal komunikasi antar process |
-| Socket | `s` | Endpoint komunikasi process, lokal atau network |
+| Socket | `s` | Endpoint komunikasi lokal antar process, misalnya Unix domain socket |
+
+Catatan: socket yang muncul sebagai entry filesystem biasanya adalah Unix domain socket lokal. Network socket TCP/UDP lebih sering dilihat dengan tool seperti `ss`, bukan sebagai file biasa di directory tree.
 
 **Regular File**
 

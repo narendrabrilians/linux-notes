@@ -261,7 +261,7 @@ sudo semanage port -m -t http_port_t -p tcp 8080
 Hapus mapping:
 
 ```bash
-sudo semanage port -d -t http_port_t -p tcp 8080
+sudo semanage port -d -p tcp 8080
 ```
 
 ## Audit dan Log

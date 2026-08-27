@@ -122,7 +122,7 @@ sudo cryptsetup close secure_data
 Header backup sangat penting:
 
 ```bash
-sudo cryptsetup luksHeaderBackup /dev/sdb1 --header-backup-file luks-header.img
+sudo cryptsetup luksHeaderBackup --header-backup-file luks-header.img /dev/sdb1
 ```
 
 Jika LUKS header rusak dan tidak ada backup header, data bisa tidak bisa dipulihkan walau passphrase benar.
@@ -163,6 +163,8 @@ sudo ip link set wg0 up
 sudo wg show
 ```
 
+Catatan: `wg setconf` memakai format konfigurasi low-level untuk `wg`. Jika file `wg0.conf` memakai format `wg-quick` seperti `Address`, `DNS`, atau `PostUp`, gunakan `sudo wg-quick up wg0`.
+
 Allowed IPs harus dipahami hati-hati. `0.0.0.0/0` berarti default route IPv4 bisa diarahkan lewat tunnel jika routing policy mendukung.
 
 ## Common Mistakes
@@ -183,4 +185,3 @@ Allowed IPs harus dipahami hati-hati. `0.0.0.0/0` berarti default route IPv4 bis
 - cryptsetup project documentation: https://gitlab.com/cryptsetup/cryptsetup/blob/master/README.md
 - WireGuard Quick Start: https://www.wireguard.com/quickstart/
 - Docker volume backup/restore concepts: https://docs.docker.com/engine/storage/volumes/
-
